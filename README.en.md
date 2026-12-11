@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/mark-v4-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/mark-v4.svg" width="96" alt="Chat Mood Gen logo"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/mark-v4-dark.svg"><img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/mark-v4.svg" width="96" alt="Chat Mood Gen logo"></picture></p>
 
 # WeChat Chat Gen
 
@@ -14,15 +14,15 @@ Four modes share the same left-side phone preview + right-side config panel. Cha
 
 | Chat mode | Invite mode |
 |---|---|
-| ![Chat mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/01-chat.webp) | ![Invite mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/02-invite.webp) |
+| ![Chat mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/01-chat.webp) | ![Invite mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/02-invite.webp) |
 | Group bubbles, red packets, custom backgrounds and avatars | Invite-to-group system flow, names auto-tinted in WeChat blue |
 
 | List mode | Moments |
 |---|---|
-| ![List mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/03-list.webp) | ![Moments](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/04-moments.webp) |
+| ![List mode](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/03-list.webp) | ![Moments](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/04-moments.webp) |
 | Batch-generate conversation lists, with unread red dots and 3×3 group avatars | Dynamic images, hashtags, locations, and comments |
 
-![Treasure Vault](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/chat-mood-gen/05-treasure.webp)
+![Treasure Vault](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/chat-mood-gen/05-treasure.webp)
 
 > Treasure Vault: corpus / nickname / avatar — **data lives only in the local browser's IndexedDB, never uploaded**.
 
